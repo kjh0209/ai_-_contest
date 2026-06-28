@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:sites.google.com)",
+      "Bash(python -c \"import reportlab; print\\('reportlab', reportlab.Version\\)\")",
+      "Bash(python -c \"import weasyprint; print\\('weasyprint', weasyprint.__version__\\)\")",
+      "Bash(python -c \"import fpdf; print\\('fpdf', fpdf.__version__\\)\")",
+      "Bash(python -c \"import matplotlib; print\\('matplotlib', matplotlib.__version__\\)\")",
+      "Bash(python -c \"import PIL; print\\('PIL', PIL.__version__\\)\")",
+      "WebSearch",
+      "WebFetch(domain:fortune.com)",
+      "WebFetch(domain:arxiv.org)",
+      "WebFetch(domain:www.cbinsights.com)",
+      "Bash(curl -sL -o \"cb_insights_startup_failure.png\" \"https://research-assets.cbinsights.com/2021/08/05144401/StartupFailures2026-TopReasons-3-833x1024.png\")",
+      "Bash(curl -sL -o \"hbs_hidden_workers.pdf\" \"https://www.hbs.edu/managing-the-future-of-work/Documents/research/hiddenworkers09032021.pdf\")",
+      "Bash(curl -sL -o \"gitclear_copilot_2024.pdf\" \"https://gitclear-public.s3.us-west-2.amazonaws.com/Coding-on-Copilot-2024-Developer-Research.pdf\")",
+      "Bash(rm -f gitclear_copilot_2024.pdf)",
+      "Read(//c/c/Users/김찬혁/Desktop/AI증강/사전설계안/assets/**)",
+      "Bash(python generate_charts.py)",
+      "Bash(python build_pdf.py)",
+      "Bash(python -c \"import fitz; print\\('pymupdf', fitz.__version__\\)\")",
+      "Bash(python -c \"import pdf2image; print\\('pdf2image', pdf2image.__version__\\)\")",
+      "Bash(python -c ' *)",
+      "Bash(rm -f preview/*.png)",
+      "Bash(python)",
+      "Bash(rm -rf preview)",
+      "Bash(grep -c \"—\" build_pdf.py 사전설계안.txt)",
+      "Bash(python *)",
+      "Bash(rm -rf __pycache__)",
+      "Bash(rm -f build_word_final.py)"
+    ]
+  }
+}
