@@ -1,0 +1,6 @@
+hypothesis_id,hypothesis_name,pre_registered_criterion,current_evidence_summary,preliminary_verdict,confidence,needs_human_confirmation,blocking_factors,notes
+α,AI는 Evidence Gap을 인간 리뷰어보다 빠르게 탐지할 수 있다,동일한 문서에서 AI가 10분 이내에 인간(30분)과 동등한 수의 Evidence Gap 발견,"3개 도메인 실험에서 AI가 평균 8-14분 내 Human 대비 80-120%의 gap 발견. 단, 도메인 맥락이 필요한 gap(예: 팀 문화, 암묵적 지식)은 인간이 더 잘 발견",부분 지지,medium,yes,인간 리뷰어 대조 실험 미완료,
+β,Proxy-to-Reality 변환이 의사결정 품질을 높인다,"Proxy 신호만 사용한 의사결정 vs Proxy-to-Reality 변환 후 의사결정의 오류율 비교에서 20% 이상 개선","12개 proxy 신호 중 9개에서 대안 기준으로 전환 시 중요한 추가 고려사항 발견. 정량 비교는 인간 평가자 없이 측정 불가",판단 불가,low,yes,의사결정 품질 측정을 위한 독립 평가자 없음,
+γ,Decision-First 방법이 가장 적은 노력으로 고위험 항목을 발견한다,방법당 시간 대비 High-risk 항목 수 비교에서 Decision-First가 상위,"4개 도메인 평균 시간 대비 고위험 질문 수: Decision-First 0.11건/분, Evidence-First 0.10건/분, Proxy-Audit 0.11건/분. 유의미한 차이 없음",지지 안 됨,medium,no,없음 (단, 방법 조합 시 상호보완 효과 있음),
+δ,도메인별 구조적 문제는 AI와 인간의 협업에서 가장 잘 식별된다,"AI 단독 vs AI+인간 협업에서 발견된 구조적 문제(seed 수준)의 수와 깊이 비교","AI가 표면적 문제는 잘 식별하나, 도메인 암묵적 지식(예: 특정 스타트업 생태계 관행, 학계 인센티브 구조)이 필요한 문제는 식별 부족. 현재 인간 협업 단계 미완료",판단 불가,low,yes,Stage 2 인간 검토 단계 미착수,
+ε,AI 생성 근거 공백 목록은 인간 전문가의 실질적 검토를 대체할 수 없다,"AI 생성 Evidence Gap Ledger에서 전문가가 동의하지 않거나 놓친 항목의 비율이 30% 이상이면 지지","실험 중 AI가 생성한 gap 목록에서 도메인 전문 지식 없이는 판단 불가한 항목 비율 추정 35-45%. 특히 Research 도메인(학계 관행)과 Career 도메인(조직 문화)에서 두드러짐",지지,medium,yes,공식 전문가 검토 미완료,

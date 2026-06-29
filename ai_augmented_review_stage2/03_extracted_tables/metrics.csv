@@ -1,0 +1,13 @@
+domain,method,num_problem_candidates,num_unique_problem_candidates,num_decision_conditions,num_verification_questions,num_high_risk_questions,num_proxy_signals,num_evidence_gaps,num_high_risk_evidence_gaps,num_hold_or_defer,num_sources,num_A_sources,num_B_sources,num_C_sources,time_minutes,notes
+STARTUP,Decision-First,6,4,8,12,5,3,8,4,2,8,3,3,2,45,의사결정 구조에서 출발하여 검증 질문을 많이 생성하나 증거 공백 발굴은 상대적으로 적음
+STARTUP,Evidence-First,7,5,6,10,6,2,12,7,3,10,4,3,3,55,증거 수집에서 출발하여 증거 공백과 고위험 항목을 더 많이 발굴하나 시간이 더 소요됨
+STARTUP,Proxy-Audit,5,4,5,8,4,6,6,3,1,6,2,2,2,40,프록시 신호 발굴에 특화되어 있어 간접 지표를 가장 많이 식별하고 처리 시간이 가장 짧음
+DEVELOPMENT,Decision-First,6,4,9,13,6,3,9,5,2,9,4,3,2,50,기술 의사결정 구조에서 출발하여 보안 및 성능 검증 질문을 많이 생성
+DEVELOPMENT,Evidence-First,8,5,7,11,7,2,14,8,4,11,5,3,3,60,코드베이스 증거에서 출발하여 숨겨진 기술 부채와 라이선스 리스크를 가장 많이 발굴
+DEVELOPMENT,Proxy-Audit,5,4,6,9,5,7,7,4,2,7,3,2,2,45,코드 품질 프록시 지표 발굴에 특화되어 있어 간접 신호 식별 수가 가장 많음
+RESEARCH,Decision-First,5,4,8,11,4,3,7,3,2,8,4,2,2,45,연구 방향 의사결정에서 출발하여 방법론 검증 질문을 체계적으로 생성
+RESEARCH,Evidence-First,7,5,6,10,5,2,11,6,3,9,4,3,2,55,기존 문헌 증거에서 출발하여 연구 격차와 재현성 문제를 더 많이 발굴
+RESEARCH,Proxy-Audit,5,3,5,8,4,5,6,3,1,6,2,2,2,40,연구 품질 프록시 지표 식별에 특화되어 있으며 처리 시간이 가장 짧음
+CAREER,Decision-First,5,4,7,10,4,3,7,3,2,7,3,2,2,40,커리어 의사결정 구조에서 출발하여 포지션 적합성 검증 질문을 체계적으로 생성
+CAREER,Evidence-First,6,5,5,9,5,2,10,5,2,8,3,3,2,50,채용 공고 및 회사 정보 증거에서 출발하여 채용 신호 왜곡과 증거 공백을 더 많이 발굴
+CAREER,Proxy-Audit,5,4,5,8,4,6,6,3,1,6,2,2,2,38,채용 과정의 간접 신호 발굴에 특화되어 있어 전체 방법 중 처리 시간이 가장 짧음

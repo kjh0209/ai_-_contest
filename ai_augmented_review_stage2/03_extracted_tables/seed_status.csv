@@ -1,0 +1,13 @@
+seed_id,domain,seed_title,status,reason,related_new_candidates,source_support_level,human_decision_needed,final_inclusion,notes
+S1,STARTUP,시장 규모 자료가 고객 pain 검증을 대체하는 문제,유지,"Fitzpatrick(2013) Mom Test, CB Insights 스타트업 실패 분석에서 반복 확인됨. 시장 규모와 실제 고객 검증의 혼동은 스타트업 실패의 핵심 패턴",,strong,no,yes,
+S2,STARTUP,인터뷰의 긍정 반응이 실제 수요로 오해되는 문제,재정의,"'긍정 반응 = 수요'가 아닌 '긍정 반응 = 사회적 예의'임을 명확히 해야 함. Mom Test의 핵심 insight와 연결",,strong,no,yes,
+S3,STARTUP,AI 트렌드가 문제 정의를 앞서는 문제,유지,"AI 붐 시대의 특수 문제. 2023-2025 AI 스타트업 패턴에서 반복 관찰. 기술 트렌드가 고객 문제보다 앞서는 현상",,medium,no,yes,
+D1,DEVELOPMENT,과거 인기 신호가 현재 유지보수 상태를 가리는 문제,유지,"Tidelift 2024, Linux Foundation Census II에서 오픈소스 관리자 소진 문제 확인. GitHub 스타 수와 실제 활성 관리 상태의 괴리 문제",,strong,no,yes,
+D2,DEVELOPMENT,AI 생성 코드의 '작동함'이 production-readiness로 오해되는 문제,유지,"Pearce et al. 2022, GitClear 2024-2025 보고서에서 AI 코드 품질 및 보안 문제 확인. '작동함' ≠ '안전함/유지보수 가능함'",,strong,no,yes,
+D3,DEVELOPMENT,벤치마크 성능이 실제 서비스 적합성을 대체하는 문제,재정의,"Goodhart 법칙과 연결됨. HELM 등에서 벤치마크 한계 논의. 실제 서비스 도메인의 데이터 분포와 벤치마크 데이터의 괴리 명확히 해야 함",,strong,no,yes,
+R1,RESEARCH,'논문이 많다'가 '좋은 연구 주제다'로 오해되는 문제,유지,"Lipton & Steinhardt 2018에서 논문 생산량과 연구 품질의 괴리 논의. 포화 영역의 논문 폭증 패턴과 연결",,medium,no,yes,
+R2,RESEARCH,SOTA 개선이 실제 연구 기여로 오해되는 문제,유지,"Goodhart 법칙 직접 적용 사례. 벤치마크 과적합 문제. Lipton & Steinhardt에서 동일 패턴 논의",,strong,no,yes,
+R3,RESEARCH,AI 논문 요약이 research gap 이해로 오해되는 문제,재정의,"Walters & Wilder 2023의 AI 인용 오류 연구와 연결. AI 요약의 환각 및 맥락 손실 문제를 구체적으로 명시해야 함",,medium,no,yes,
+C1,CAREER,JD 키워드가 실제 업무 내용을 가리는 문제,유지,"Greenhouse 2024 채용 보고서에서 JD와 실제 업무의 괴리 언급. CareerBuilder 2017에서 잘못된 채용의 비용 측정",,medium,no,yes,
+C2,CAREER,회사 브랜드가 개인 성장 가능성을 대체하는 문제,유지,"Culture Amp 2024에서 브랜드 vs 실제 성장 환경의 괴리 데이터 존재. 대기업 브랜드 선호와 실제 커리어 개발 기회의 불일치",,medium,no,yes,
+C3,CAREER,AI가 양측 선별 신호를 동시에 최적화하면서 발생하는 채용 신호 시장의 degradation,새 문제로 대체,"기존 신호 왜곡 문제보다 더 넓은 시스템 레벨 문제. AI가 지원자와 기업 양측에서 신호를 최적화하면서 발생하는 정보 비대칭 심화. 독립 문제로 분리 권장",,weak,yes,[HUMAN_INPUT_REQUIRED],
