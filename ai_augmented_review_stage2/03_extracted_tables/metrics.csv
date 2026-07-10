@@ -1,0 +1,13 @@
+domain,method,num_problem_candidates,num_unique_problem_candidates,num_decision_conditions,num_verification_questions,num_high_risk_questions,num_proxy_signals,num_evidence_gaps,num_high_risk_evidence_gaps,num_hold_or_defer,num_sources,time_minutes,notes
+startup,A,10,3,0,0,0,2,0,0,0,4,30,[AI_INFERENCE]
+startup,B,8,4,14,14,6,4,0,0,0,5,30,[AI_INFERENCE]
+startup,C,7,5,0,0,0,3,13,5,1,5,30,[AI_INFERENCE]
+development,B,9,4,15,15,8,5,0,0,0,7,30,[AI_INFERENCE]
+development,C,6,4,0,0,0,4,14,7,1,7,30,[AI_INFERENCE]
+development,A,8,2,0,0,0,3,0,0,0,3,30,[AI_INFERENCE]
+research,C,7,4,0,0,0,2,13,6,1,6,30,[AI_INFERENCE]
+research,A,9,3,0,0,0,1,0,0,0,3,30,[AI_INFERENCE - citation hallucination risk high]
+research,B,8,4,13,13,6,3,0,0,0,6,30,[AI_INFERENCE]
+career,A,9,3,0,0,0,3,0,0,0,4,30,[AI_INFERENCE]
+career,C,7,4,0,0,0,2,12,4,1,4,30,[AI_INFERENCE - info asymmetry fundamental]
+career,B,8,4,13,13,5,4,0,0,0,4,30,[AI_INFERENCE]
